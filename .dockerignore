@@ -1,0 +1,7 @@
+target/
+.git/
+.gitignore
+*.md
+nb-configuration.xml
+.idea/
+*.iml
